@@ -1,0 +1,14 @@
+torch
+tensorflow
+keras
+numpy
+pandas
+opencv-python
+matplotlib
+scikit-learn
+streamlit
+Pillow
+tqdm
+albumentations
+ultralytics
+torchvision

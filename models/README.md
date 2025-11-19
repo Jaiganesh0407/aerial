@@ -1,0 +1,1 @@
+Place your trained Keras model here as `best_model.h5`. If absent, the app will create a tiny placeholder model for demo purposes.

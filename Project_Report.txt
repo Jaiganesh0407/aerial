@@ -1,0 +1,12 @@
+Project Report — Aerial Object Classification & Detection
+
+Summary:
+- Binary classification for Bird vs Drone using aerial images.
+- Implemented custom CNN and transfer learning (EfficientNetB0).
+- Optional YOLOv8 pipeline for object detection.
+
+Results:
+- Include model accuracy, confusion matrix, precision, recall in notebooks after training.
+
+Usage:
+- See README.md for quick deployment steps.
